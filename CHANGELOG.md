@@ -1,5 +1,9 @@
 # Jurnal de modificări — NOMIA
 
+## 1.1.5 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 1.1.4 — 2026-11-19
 
 - Detaliul NHI se randează în două containere (desktop și mobil): butonul de favorit, caseta de note și contorul de caractere aveau aceleași id-uri în ambele, iar contorul unei casete se actualiza în cealaltă. Id-urile au acum sufixul containerului, contorul își găsește elementul corect, iar caseta de note are etichetă accesibilă (constatat de bateria adversarială din 19 noiembrie 2026)

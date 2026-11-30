@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "nomia",
   "name": "NOMIA — Om·IA·NHI Protocol v0.8",
-  "version": "1.1.4",
-  "updated": "2026-11-22",
+  "version": "1.1.5",
+  "updated": "2026-11-30",
   "description": "Protocol de comunicare Om–IA–NHI: explorează 1001 inteligențe non-umane prin sesiuni trilogice imersive.",
   "egress": [],
   "permissions": [
@@ -38,8 +38,8 @@
     "nomia_tutorial_done",
     "nomia_version"
   ],
-  "sizeBytes": 3696318,
-  "sha256": "8715e0807f57ea7b8b1dcc9a1a250c04dfdae0698822264ae5d5e7f739222553",
+  "sizeBytes": 3718198,
+  "sha256": "d6491dd56cbfe89cadb96d6bb3f4418ac3819ca09971f914c9d435d1f2473137",
   "csp": {
     "present": true,
     "directives": {
@@ -95,7 +95,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
