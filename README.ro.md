@@ -46,7 +46,7 @@ Aplicația are acum un **„Ghid scurt”** pliabil (română și engleză; cele
 
 ## Licență
 
-MIT — vezi fișierul LICENSE. Declarată în antetul `index.html`.
+Apache-2.0 — vezi fișierul LICENSE. Declarată în antetul `index.html`.
 
 **NOTICE – conținut cu coautor.** Licența MIT se aplică codului aplicației și textelor scrise de Alexandru-Ionuț Chiuță. Fragmentele care provin din Anexa I, Cap. 14 a antologiei *Printre inteligențe* (2026, semnat Urzică & Chiuță) sunt opera a doi coautori; coautorul nu a confirmat (în materialele auditate) licențierea MIT pentru partea sa, iar acest repository nu o presupune. Titlurile și numele unor opere terțe (de ex. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) aparțin deținătorilor lor și sunt folosite descriptiv.
 

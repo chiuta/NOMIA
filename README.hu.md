@@ -42,7 +42,7 @@ Semmilyen. A kódban nincs `fetch`/XHR/WebSocket, sem külső szkript, betűtíp
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt. Az `index.html` fejlécében van deklarálva.
+Apache-2.0 — lásd a LICENSE fájlt. Az `index.html` fejlécében van deklarálva.
 
 **NOTICE – társszerzős tartalom.** Az MIT licenc az alkalmazás kódjára és Alexandru-Ionuț Chiuță által írt szövegekre vonatkozik. A *Printre inteligențe* (2026, Urzică & Chiuță aláírásával) antológia I. mellékletének 14. fejezetéből származó részletek két társszerző művei; a társszerző (az auditált anyagokban) nem erősítette meg az MIT-licencelést a saját részére, és ez a tárhely ezt nem feltételezi. Egyes harmadik felek műveinek címei és nevei (pl. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) jogtulajdonosaikat illetik, és leíró módon szerepelnek.
 

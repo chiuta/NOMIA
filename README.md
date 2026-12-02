@@ -46,7 +46,7 @@ The app now has a collapsible **"Short guide"** (Romanian and English; other lan
 
 ## License
 
-MIT — see the LICENSE file. Declared in the header of `index.html`.
+Apache-2.0 — see the LICENSE file. Declared in the header of `index.html`.
 
 **NOTICE – co-authored content.** The MIT license applies to the application code and to the texts written by Alexandru-Ionuț Chiuță. The fragments that come from Annex I, Ch. 14 of the anthology *Printre inteligențe* (2026, signed Urzică & Chiuță) are the work of two co-authors; the co-author has not confirmed (in the audited materials) MIT licensing for his part, and this repository does not assume it. The titles and names of some third-party works (e.g. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) belong to their holders and are used descriptively.
 

@@ -42,7 +42,7 @@ Keine. Im Code gibt es kein `fetch`/XHR/WebSocket und keine externen Skripte, Sc
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE. Im Kopf von `index.html` deklariert.
+Apache-2.0 — siehe Datei LICENSE. Im Kopf von `index.html` deklariert.
 
 **NOTICE – Inhalt mit Mitautor.** Die MIT-Lizenz gilt für den Code der Anwendung und die von Alexandru-Ionuț Chiuță geschriebenen Texte. Die Fragmente aus Anhang I, Kap. 14 der Anthologie *Printre inteligențe* (2026, gezeichnet Urzică & Chiuță) sind das Werk zweier Mitautoren; der Mitautor hat (in den geprüften Unterlagen) die MIT-Lizenzierung seines Anteils nicht bestätigt, und dieses Repository setzt sie nicht voraus. Die Titel und Namen einiger Werke Dritter (z. B. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) gehören ihren Inhabern und werden beschreibend verwendet.
 

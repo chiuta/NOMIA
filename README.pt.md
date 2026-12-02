@@ -42,7 +42,7 @@ Nenhuns. No código não existem `fetch`/XHR/WebSocket nem scripts, tipos de let
 
 ## Licença
 
-MIT — veja o ficheiro LICENSE. Declarada no cabeçalho de `index.html`.
+Apache-2.0 — veja o ficheiro LICENSE. Declarada no cabeçalho de `index.html`.
 
 **NOTICE – conteúdo com coautor.** A licença MIT aplica-se ao código da aplicação e aos textos escritos por Alexandru-Ionuț Chiuță. Os fragmentos provenientes do Anexo I, cap. 14 da antologia *Printre inteligențe* (2026, assinada Urzică & Chiuță) são obra de dois coautores; o coautor não confirmou (nos materiais auditados) o licenciamento MIT para a sua parte, e este repositório não o pressupõe. Os títulos e nomes de algumas obras de terceiros (p. ex. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) pertencem aos respetivos titulares e são usados a título descritivo.
 

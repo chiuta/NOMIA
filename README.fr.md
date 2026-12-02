@@ -42,7 +42,7 @@ Aucune. Le code ne contient ni `fetch`/XHR/WebSocket, ni scripts, polices ou ima
 
 ## Licence
 
-MIT — voir le fichier LICENSE. Déclarée dans l'en-tête de `index.html`.
+Apache-2.0 — voir le fichier LICENSE. Déclarée dans l'en-tête de `index.html`.
 
 **NOTICE – contenu à co-auteur.** La licence MIT s'applique au code de l'application et aux textes écrits par Alexandru-Ionuț Chiuță. Les fragments provenant de l'Annexe I, chap. 14 de l'anthologie *Printre inteligențe* (2026, signée Urzică & Chiuță) sont l'œuvre de deux co-auteurs ; le co-auteur n'a pas confirmé (dans les documents audités) la licence MIT pour sa part, et ce dépôt ne la présume pas. Les titres et noms de certaines œuvres de tiers (p. ex. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) appartiennent à leurs titulaires et sont utilisés à titre descriptif.
 
