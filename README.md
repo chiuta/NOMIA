@@ -52,8 +52,8 @@ Apache-2.0 — see the LICENSE file. Declared in the header of `index.html`.
 
 ## Rights and attribution
 
-- **The author's part:** the declared license (MIT) applies ONLY to the application code and to the texts written by Alexandru-Ionuț Chiuță.
-- **Co-author:** Annex I, Ch. 14 of *Printre inteligențe* (Urzică & Chiuță) – the co-author has not confirmed MIT licensing; it is not assumed.
+- **The author's part:** the declared license (Apache-2.0) applies ONLY to the application code and to the texts written by Alexandru-Ionuț Chiuță.
+- **Co-author:** Annex I, Ch. 14 of *Printre inteligențe* (Urzică & Chiuță) – the co-author has not confirmed Apache-2.0 licensing; it is not assumed.
 - **Third-party materials:** titles/names of works (used descriptively) and the scientific references in the sheets belong to their holders; the MIT license does not cover them.
 - **Rectification / withdrawal:** if you are a rights holder or a person mentioned and wish to have something corrected or withdrawn, write to alexio@trom.tf; we reply within 7 days.
 

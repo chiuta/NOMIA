@@ -44,12 +44,12 @@ Nenhuns. No código não existem `fetch`/XHR/WebSocket nem scripts, tipos de let
 
 Apache-2.0 — veja o ficheiro LICENSE. Declarada no cabeçalho de `index.html`.
 
-**NOTICE – conteúdo com coautor.** A licença MIT aplica-se ao código da aplicação e aos textos escritos por Alexandru-Ionuț Chiuță. Os fragmentos provenientes do Anexo I, cap. 14 da antologia *Printre inteligențe* (2026, assinada Urzică & Chiuță) são obra de dois coautores; o coautor não confirmou (nos materiais auditados) o licenciamento MIT para a sua parte, e este repositório não o pressupõe. Os títulos e nomes de algumas obras de terceiros (p. ex. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) pertencem aos respetivos titulares e são usados a título descritivo.
+**NOTICE – conteúdo com coautor.** A licença Apache-2.0 aplica-se ao código da aplicação e aos textos escritos por Alexandru-Ionuț Chiuță. Os fragmentos provenientes do Anexo I, cap. 14 da antologia *Printre inteligențe* (2026, assinada Urzică & Chiuță) são obra de dois coautores; o coautor não confirmou (nos materiais auditados) o licenciamento Apache-2.0 para a sua parte, e este repositório não o pressupõe. Os títulos e nomes de algumas obras de terceiros (p. ex. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) pertencem aos respetivos titulares e são usados a título descritivo.
 
 ## Direitos e atribuição
 
-- **Parte do autor:** a licença declarada (MIT) aplica-se APENAS ao código da aplicação e aos textos escritos por Alexandru-Ionuț Chiuță.
-- **Coautor:** Anexo I, cap. 14 de *Printre inteligențe* (Urzică & Chiuță) – o coautor não confirmou o licenciamento MIT; não é pressuposto.
+- **Parte do autor:** a licença declarada (Apache-2.0) aplica-se APENAS ao código da aplicação e aos textos escritos por Alexandru-Ionuț Chiuță.
+- **Coautor:** Anexo I, cap. 14 de *Printre inteligențe* (Urzică & Chiuță) – o coautor não confirmou o licenciamento Apache-2.0; não é pressuposto.
 - **Materiais de terceiros:** títulos/nomes de obras (usados a título descritivo) e as referências científicas das fichas pertencem aos respetivos titulares; a licença MIT não os abrange.
 - **Retificação / retirada:** se é titular de direitos ou uma pessoa mencionada e deseja a correção ou a retirada, escreva para alexio@trom.tf; respondemos em 7 dias.
 

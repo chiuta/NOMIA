@@ -44,13 +44,13 @@ Keine. Im Code gibt es kein `fetch`/XHR/WebSocket und keine externen Skripte, Sc
 
 Apache-2.0 — siehe Datei LICENSE. Im Kopf von `index.html` deklariert.
 
-**NOTICE – Inhalt mit Mitautor.** Die MIT-Lizenz gilt für den Code der Anwendung und die von Alexandru-Ionuț Chiuță geschriebenen Texte. Die Fragmente aus Anhang I, Kap. 14 der Anthologie *Printre inteligențe* (2026, gezeichnet Urzică & Chiuță) sind das Werk zweier Mitautoren; der Mitautor hat (in den geprüften Unterlagen) die MIT-Lizenzierung seines Anteils nicht bestätigt, und dieses Repository setzt sie nicht voraus. Die Titel und Namen einiger Werke Dritter (z. B. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) gehören ihren Inhabern und werden beschreibend verwendet.
+**NOTICE – Inhalt mit Mitautor.** Die Apache-2.0-Lizenz gilt für den Code der Anwendung und die von Alexandru-Ionuț Chiuță geschriebenen Texte. Die Fragmente aus Anhang I, Kap. 14 der Anthologie *Printre inteligențe* (2026, gezeichnet Urzică & Chiuță) sind das Werk zweier Mitautoren; der Mitautor hat (in den geprüften Unterlagen) die Apache-2.0-Lizenzierung seines Anteils nicht bestätigt, und dieses Repository setzt sie nicht voraus. Die Titel und Namen einiger Werke Dritter (z. B. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) gehören ihren Inhabern und werden beschreibend verwendet.
 
 ## Rechte und Namensnennung
 
-- **Anteil des Autors:** Die deklarierte Lizenz (MIT) gilt NUR für den Code der Anwendung und die von Alexandru-Ionuț Chiuță geschriebenen Texte.
-- **Mitautor:** Anhang I, Kap. 14 von *Printre inteligențe* (Urzică & Chiuță) – der Mitautor hat die MIT-Lizenzierung nicht bestätigt; sie wird nicht vorausgesetzt.
-- **Materialien Dritter:** Titel/Namen von Werken (beschreibend verwendet) und die wissenschaftlichen Verweise in den Datenblättern gehören ihren Inhabern; die MIT-Lizenz deckt sie nicht ab.
+- **Anteil des Autors:** Die deklarierte Lizenz (Apache-2.0) gilt NUR für den Code der Anwendung und die von Alexandru-Ionuț Chiuță geschriebenen Texte.
+- **Mitautor:** Anhang I, Kap. 14 von *Printre inteligențe* (Urzică & Chiuță) – der Mitautor hat die Apache-2.0-Lizenzierung nicht bestätigt; sie wird nicht vorausgesetzt.
+- **Materialien Dritter:** Titel/Namen von Werken (beschreibend verwendet) und die wissenschaftlichen Verweise in den Datenblättern gehören ihren Inhabern; die Apache-2.0-Lizenz deckt sie nicht ab.
 - **Berichtigung / Rücknahme:** Wenn Sie Rechteinhaber oder eine erwähnte Person sind und eine Berichtigung oder Rücknahme wünschen, schreiben Sie an alexio@trom.tf; wir antworten innerhalb von 7 Tagen.
 
 *EN:* The MIT licence applies ONLY to the code and to texts written by Alexandru-Ionuț Chiuță. The co-authored part (Annex I, Ch. 14, Urzică & Chiuță) is not assumed to be MIT-licensed; third-party materials belong to their holders and are not covered by the MIT licence. Rights holders or persons mentioned may request correction or withdrawal at alexio@trom.tf (reply within 7 days). The same note is visible in the app (log bar, "Drepturi și atribuire").

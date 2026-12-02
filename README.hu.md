@@ -44,13 +44,13 @@ Semmilyen. A kódban nincs `fetch`/XHR/WebSocket, sem külső szkript, betűtíp
 
 Apache-2.0 — lásd a LICENSE fájlt. Az `index.html` fejlécében van deklarálva.
 
-**NOTICE – társszerzős tartalom.** Az MIT licenc az alkalmazás kódjára és Alexandru-Ionuț Chiuță által írt szövegekre vonatkozik. A *Printre inteligențe* (2026, Urzică & Chiuță aláírásával) antológia I. mellékletének 14. fejezetéből származó részletek két társszerző művei; a társszerző (az auditált anyagokban) nem erősítette meg az MIT-licencelést a saját részére, és ez a tárhely ezt nem feltételezi. Egyes harmadik felek műveinek címei és nevei (pl. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) jogtulajdonosaikat illetik, és leíró módon szerepelnek.
+**NOTICE – társszerzős tartalom.** Az Apache-2.0 licenc az alkalmazás kódjára és Alexandru-Ionuț Chiuță által írt szövegekre vonatkozik. A *Printre inteligențe* (2026, Urzică & Chiuță aláírásával) antológia I. mellékletének 14. fejezetéből származó részletek két társszerző művei; a társszerző (az auditált anyagokban) nem erősítette meg az Apache-2.0-licencelést a saját részére, és ez a tárhely ezt nem feltételezi. Egyes harmadik felek műveinek címei és nevei (pl. *Solaris*, *Norul Negru*, *Monolitul*, *Prima Directivă*) jogtulajdonosaikat illetik, és leíró módon szerepelnek.
 
 ## Jogok és forrásmegjelölés
 
-- **A szerző része:** a deklarált licenc (MIT) KIZÁRÓLAG az alkalmazás kódjára és az Alexandru-Ionuț Chiuță által írt szövegekre vonatkozik.
-- **Társszerző:** a *Printre inteligențe* I. mellékletének 14. fejezete (Urzică & Chiuță) – a társszerző nem erősítette meg az MIT-licencelést; ezt nem feltételezzük.
-- **Harmadik felek anyagai:** a művek címei/nevei (leíró módon használva) és a lapokon szereplő tudományos hivatkozások jogtulajdonosaikat illetik; az MIT licenc nem terjed ki rájuk.
+- **A szerző része:** a deklarált licenc (Apache-2.0) KIZÁRÓLAG az alkalmazás kódjára és az Alexandru-Ionuț Chiuță által írt szövegekre vonatkozik.
+- **Társszerző:** a *Printre inteligențe* I. mellékletének 14. fejezete (Urzică & Chiuță) – a társszerző nem erősítette meg az Apache-2.0-licencelést; ezt nem feltételezzük.
+- **Harmadik felek anyagai:** a művek címei/nevei (leíró módon használva) és a lapokon szereplő tudományos hivatkozások jogtulajdonosaikat illetik; az Apache-2.0 licenc nem terjed ki rájuk.
 - **Helyesbítés / visszavonás:** ha Ön jogtulajdonos vagy említett személy, és helyesbítést vagy visszavonást kér, írjon az alexio@trom.tf címre; 7 napon belül válaszolunk.
 
 *EN:* The MIT licence applies ONLY to the code and to texts written by Alexandru-Ionuț Chiuță. The co-authored part (Annex I, Ch. 14, Urzică & Chiuță) is not assumed to be MIT-licensed; third-party materials belong to their holders and are not covered by the MIT licence. Rights holders or persons mentioned may request correction or withdrawal at alexio@trom.tf (reply within 7 days). The same note is visible in the app (log bar, "Drepturi și atribuire").
