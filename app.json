@@ -38,8 +38,8 @@
     "nomia_tutorial_done",
     "nomia_version"
   ],
-  "sizeBytes": 3719954,
-  "sha256": "9469f32c27900d44f61b47f5d50ef9dbb8e4d9dd6400c975c0380fb495bc5e04",
+  "sizeBytes": 3749546,
+  "sha256": "e811314feee94cfdbec34a3bd1478ca8448ea5896ca8b9d1dafb1da889a3ef7d",
   "csp": {
     "present": true,
     "directives": {
@@ -86,6 +86,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -106,6 +107,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -114,5 +116,16 @@
       "tts"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 29,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
