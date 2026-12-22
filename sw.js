@@ -1,9 +1,11 @@
 /* NOMIA service worker — offline cache (network-first for the app shell so updates arrive immediately;
    cache-first for i18n/* and data/* packs, which are versioned through ?v=<build>) */
-const CACHE = 'nomia-v23';
+const CACHE = 'nomia-v23.u1';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png', './i18n/keys.js?v=1.1.6'];
+/*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
+self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(function(u){return new Request(u,{cache:'reload'})})).catch(() => {})));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('nomia-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

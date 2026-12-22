@@ -38,8 +38,8 @@
     "nomia_tutorial_done",
     "nomia_version"
   ],
-  "sizeBytes": 3751161,
-  "sha256": "f4986e48e274d244948b82f59726e58dd03300e57b0a8c3ba7021ce7f290f285",
+  "sizeBytes": 3753599,
+  "sha256": "bef122d12b30cdf5ec9a72f1d320d4c5b0217eeaa1342f53894b4f8fe969a82b",
   "csp": {
     "present": true,
     "directives": {
@@ -52,7 +52,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' sha256×15",
+      "script-src": "'self' sha256×16",
       "connect-src": "'self'",
       "upgrade-insecure-requests": "''"
     },
