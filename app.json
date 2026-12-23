@@ -38,8 +38,8 @@
     "nomia_tutorial_done",
     "nomia_version"
   ],
-  "sizeBytes": 3754920,
-  "sha256": "b86d70bb2589702a22180c6b9bc0fac76eab389e847928bf55ca380d260434f3",
+  "sizeBytes": 3754913,
+  "sha256": "15fa4e97c3654b591a89a05ed8a8dbbca809e075a0d4351871993552b538c3fb",
   "csp": {
     "present": true,
     "directives": {
